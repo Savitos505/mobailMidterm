@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/navigation"
+    app:startDestination="@id/ProductListFragment_nav">
+
+    <fragment
+        android:id="@+id/ProductListFragment_nav"
+        android:label="ProductList"
+        android:name="com.example.midleterm.ProductListFragment">
+
+        <action
+            android:id="@+id/action_ProductListFragment_nav_to_ProductDetailFragment_nav"
+            app:destination="@id/ProductDetailFragment_nav" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ProductDetailFragment_nav"
+        android:label="ProductDetail"
+        android:name="com.example.midleterm.ProductDetailFragment">
+
+    </fragment>
+
+</navigation>

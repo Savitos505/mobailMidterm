@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:orientation="vertical"
+    android:background="@color/gray"
+    android:layout_marginTop="2dp">
+
+    <TextView
+
+        android:paddingLeft="50dp"
+        android:id="@+id/ProductName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Product"
+        android:layout_margin="15dp"
+        android:textSize="24dp"
+        android:textColor="@color/blue"/>
+    <TextView
+        android:paddingLeft="50dp"
+        android:id="@+id/ProductPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Price"
+        android:layout_marginLeft="15dp"
+        android:layout_marginBottom="15dp"
+        android:textColor="@color/black"
+        android:textSize="30dp"/>
+
+    <Button
+        android:layout_marginLeft="50dp"
+        android:id="@+id/ProductDetailButton"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="Details"
+        android:textSize="16dp"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/button"/>
+
+</LinearLayout>
